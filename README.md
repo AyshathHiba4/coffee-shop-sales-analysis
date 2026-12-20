@@ -1,2 +1,42 @@
-# coffee-shop-sales-analysis
-Coffee Shop Sales Analysis using Power BI and Excel
+# Coffee Shop Sales Analysis
+
+## Project Overview
+An interactive sales analysis project designed to
+understand coffee shop performance and identify
+sales trends using Power BI and Microsoft Excel.
+
+## Objectives
+- Analyze overall sales performance.
+- Identify best-selling products.
+- Understand customer purchasing patterns.
+- Analyze sales trends over time.
+- Identify business growth opportunities.
+
+## Tools Used
+- Microsoft Excel
+- Power BI
+- Data Cleaning
+- Data Visualization
+
+## Dashboard Preview
+
+![Coffee Shop Dashboard](Dashboard-Screenshots/coffee-dashboard.png)
+
+## Key Analysis
+- Sales Performance Analysis
+- Product Analysis
+- Customer Analysis
+- Geographic Sales Analysis
+
+## Project Files
+- Dataset
+- Power BI Dashboard
+- Excel Dashboard
+- Dashboard Screenshots
+
+## Interactive Dashboard
+[View Power BI Dashboard](ADD_YOUR_LINK_HERE)
+
+## Author
+Ayshath Hiba
+
