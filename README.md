@@ -35,7 +35,8 @@ sales trends using Power BI and Microsoft Excel.
 - Dashboard Screenshots
 
 ## Interactive Dashboard
-[View Power BI Dashboard](ADD_YOUR_LINK_HERE)
+[View Power BI Dashboard](https://github.com/AyshathHiba4/coffee-shop-sales-analysis/tree/main/Power BI dashboard.pbix)
+[View Excel Dashboard](https://github.com/AyshathHiba4/coffee-shop-sales-analysis/tree/main/Excel Dashboard.xlsx)
 
 ## Author
 Ayshath Hiba
