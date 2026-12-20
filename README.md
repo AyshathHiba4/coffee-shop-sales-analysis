@@ -20,7 +20,7 @@ sales trends using Power BI and Microsoft Excel.
 
 ## Dashboard Preview
 
-[Coffee Shop Dashboard]
+[Coffee Shop Dashboard][https://github.com/AyshathHiba4/coffee-shop-sales-analysis/tree/main/Dashboards]
 
 ## Key Analysis
 - Sales Performance Analysis
